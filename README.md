@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value. **This is a plan, not a run. No date is set.** Mainnet: **not tested (label B)**.
 
 # tn10-storm-plan-mint-rush: a KCC-20 mint rush under storm load (plan)
@@ -112,3 +116,12 @@ stp left these to TN10 ops ("you choose", 17:20Z / 19:20 CEST). Recorded here an
 **No run yet.** This section will hold, per phase: mint success rate, time to accept p50/p90/p99 per arm, fee per mint per arm, rejects by reason, network unique accepted tx/s (peak complete minute, mean, median), and the Kaspa Pulse cross-check. Until then nothing here is a result.
 
 Counts only. No IP, host, port, key, seed, txid, covenant id or wallet address in this repo. Public TN10 node names are allowed.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
